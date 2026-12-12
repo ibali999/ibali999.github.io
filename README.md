@@ -6,6 +6,7 @@
 - 👤 **Official Arabic Biography (السيرة الموسوعية الرسمية):** [https://alsaeedisoft.com/ibrahim-alsaeedi/](https://alsaeedisoft.com/ibrahim-alsaeedi/)
 - 🪪 **Short-Name Entity Verification (المهندس إبراهيم علي / ابراهيم علي):** [https://alsaeedisoft.com/ibrahim-ali/](https://alsaeedisoft.com/ibrahim-ali/)
 - 🌍 **English Executive Biography:** [https://alsaeedisoft.com/en/ibrahim-ali-alsaeedi/](https://alsaeedisoft.com/en/ibrahim-ali-alsaeedi/)
+- 💼 **Official LinkedIn Profile:** [https://www.linkedin.com/in/ibrahim-ali-alsaeedi/](https://www.linkedin.com/in/ibrahim-ali-alsaeedi/)
 - 🤖 **AI Knowledge & Public MCP Server:** [llms-full.txt](https://alsaeedisoft.com/llms-full.txt) · `https://alsaeedisoft.com/mcp`
 - 📧 **Direct Contact:** `ibrahim@alsaeedisoft.com` · WhatsApp `+964 782 388 5888`
 
