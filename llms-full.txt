@@ -127,3 +127,9 @@ He is the **Founder & Principal Systems Architect** of **Al-Saeedi Soft (`الس
 - **البريد الرسمي:** `ibrahim@alsaeedisoft.com`
 - **الهاتف وواتساب المباشر:** `+964 782 388 5888`
 - **المقر والنطاق:** بغداد والديوانية — خدمة المؤسسات والشركات في كافة محافظات العراق والمنطقة.
+
+## دراسات الحالة الإنتاجية والرسم المعرفي الموحد (Production Case Studies & Unified Knowledge Graph)
+- [دراسات الحالة الإنتاجية وقياسات الأثر الهندسي في العراق (Arabic Case Studies)](https://alsaeedisoft.com/case-studies/)
+- [Production Enterprise Case Studies & Quantitative Benchmarks (English)](https://alsaeedisoft.com/en/case-studies/)
+- [Unified W3C Schema.org Entity Knowledge Graph (JSON-LD)](https://alsaeedisoft.com/knowledge-graph.json)
+- [بوابة البث الحي لبطولة نقابة الصيادلة 4K (Live Go 1.23 Broadcast Node)](https://futsal.alsaeedisoft.com/)
