@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person",
+      "@type": "Person",
+      "name": "إبراهيم علي السعيدي (المهندس ابراهيم علي | Eng. Ibrahim Ali Al-Saeedi)",
+      "givenName": "إبراهيم",
+      "additionalName": "علي",
+      "familyName": "السعيدي",
+      "alternateName": [
+        "ابراهيم علي",
+        "إبراهيم علي",
+        "المهندس ابراهيم علي",
+        "المهندس إبراهيم علي",
+        "م. ابراهيم علي",
+        "م. إبراهيم علي السعيدي",
+        "إبراهيم علي عبد الحسين السعيدي",
+        "ابراهيم السعيدي",
+        "إبراهيم السعيدي",
+        "Ibrahim Ali",
+        "Eng. Ibrahim Ali",
+        "Ibrahim Ali Iraq",
+        "Ibrahim Ali Al-Saeedi",
+        "Eng. Ibrahim Ali Al-Saeedi"
+      ],
+      "disambiguatingDescription": "Principal Distributed Systems & Cloud/Mobile Software Architect in Iraq, Founder of Al-Saeedi Soft & Owner of MedSoft Software, 2x Cisco Cybersecurity Certified, and Official Apple App Store Developer ('ibrahim ali', Artist ID 1875806035). Contemporary software architect distinct from 1970s Iraqi football player Ibrahim Ali (born 1950).",
+      "jobTitle": "Principal Distributed Systems & Cloud/Mobile Software Architect · Founder of Al-Saeedi Soft & Owner of MedSoft Software",
+      "nationality": "Iraqi",
+      "email": "mailto:ibrahim@alsaeedisoft.com",
+      "telephone": "+9647823885888",
+      "url": "https://alsaeedisoft.com/ibrahim-alsaeedi/",
+      "founder": [
+        {
+          "@id": "https://alsaeedisoft.com/#organization"
+        },
+        {
+          "@id": "https://alsaeedisoft.com/#medsoft-company"
+        }
+      ],
+      "worksFor": [
+        {
+          "@id": "https://alsaeedisoft.com/#organization"
+        },
+        {
+          "@id": "https://alsaeedisoft.com/#medsoft-company"
+        }
+      ],
+      "sameAs": [
+        "https://alsaeedisoft.com/ibrahim-ali/",
+        "https://alsaeedisoft.com/en/ibrahim-ali/",
+        "https://alsaeedisoft.com/ibrahim-alsaeedi/",
+        "https://alsaeedisoft.com/en/ibrahim-ali-alsaeedi/",
+        "https://alsaeedisoft.com/engineering/",
+        "https://alsaeedisoft.com/en/engineering/",
+        "https://alsaeedisoft.com/case-studies/",
+        "https://alsaeedisoft.com/en/case-studies/",
+        "https://apps.apple.com/us/developer/ibrahim-ali/id1875806035",
+        "https://apps.apple.com/iq/developer/ibrahim-ali/id1875806035",
+        "https://github.com/ibali999",
+        "https://ibali999.github.io/",
+        "https://ibali999.github.io/ibrahim-ali/",
+        "https://www.linkedin.com/in/ibrahim-ali-alsaeedi/"
+      ]
+    },
+    {
+      "@id": "https://alsaeedisoft.com/#organization",
+      "@type": "Organization",
+      "name": "السعيدي للبرمجيات | Al-Saeedi Soft",
+      "url": "https://alsaeedisoft.com/",
+      "founder": {
+        "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person"
+      },
+      "sameAs": [
+        "https://apps.apple.com/us/developer/ibrahim-ali/id1875806035",
+        "https://github.com/ibali999"
+      ]
+    },
+    {
+      "@id": "https://alsaeedisoft.com/#medsoft-company",
+      "@type": "Organization",
+      "name": "شركة ميد سوفت للبرمجيات | MedSoft Software",
+      "url": "https://alsaeedisoft.com/systems/medsoft/",
+      "founder": {
+        "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "go-mtls-zerolock-sync",
+      "codeRepository": "https://github.com/ibali999/go-mtls-zerolock-sync",
+      "programmingLanguage": "Go",
+      "author": {
+        "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person"
+      },
+      "about": "https://alsaeedisoft.com/en/engineering/mtls-zero-lock-sync/"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "pg17-rls-sovereign-vault",
+      "codeRepository": "https://github.com/ibali999/pg17-rls-sovereign-vault",
+      "programmingLanguage": [
+        "Go",
+        "PLpgSQL"
+      ],
+      "author": {
+        "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person"
+      },
+      "about": "https://alsaeedisoft.com/en/engineering/multi-tenant-rls-cryptography/"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "sqlite-wal-0ms-localfirst",
+      "codeRepository": "https://github.com/ibali999/sqlite-wal-0ms-localfirst",
+      "programmingLanguage": [
+        "Go",
+        "SQL"
+      ],
+      "author": {
+        "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person"
+      },
+      "about": "https://alsaeedisoft.com/en/engineering/offline-first-0ms-wal-engine/"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "go-streamable-mcp-server",
+      "codeRepository": "https://github.com/ibali999/go-streamable-mcp-server",
+      "programmingLanguage": "Go",
+      "author": {
+        "@id": "https://alsaeedisoft.com/ibrahim-alsaeedi/#person"
+      },
+      "about": "https://alsaeedisoft.com/en/engineering/realtime-arena-crossplatform/"
+    }
+  ]
+}
